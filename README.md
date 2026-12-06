@@ -2,7 +2,7 @@
 
 # Christian McCaffrey
 
-**Agent-swarm infrastructure** · Florida · CEO of VeUP, Nov 2024 to Sep 2026
+**Agent-swarm infrastructure** · Florida · CEO of VeUP, 2024 to 2026
 
 ![Rust](https://img.shields.io/badge/-Rust-2b2b2b?style=flat-square&logo=rust&logoColor=dea584)
 ![Swift](https://img.shields.io/badge/-Swift-2b2b2b?style=flat-square&logo=swift&logoColor=F05138)
@@ -139,7 +139,7 @@ flightdeck exists so those failures are detectable rather than silent. It reconc
 
 ## Connect
 
-I was CEO of VeUP, an AWS partner, from November 2024 to September 2026. The telemetry here is my own rig, not a company total. The work I care about is at the frontier: delivery executed by agent swarms, measured honestly enough to trust.
+I was CEO of VeUP, an AWS partner, from 2024 to 2026. The telemetry here is my own rig, not a company total. The work I care about is at the frontier: delivery executed by agent swarms, measured honestly enough to trust.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cbxmc-2b2b2b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/cbxmc/)
 [![viberank](https://img.shields.io/badge/viberank-cmc--veup-2b2b2b?style=flat-square&logo=speedtest&logoColor=white)](https://viberank.app/profile/cmc-veup)
