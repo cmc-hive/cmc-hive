@@ -20,6 +20,7 @@
 [![swarm](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fswarm.json&cacheSeconds=300&v=202612060430)](https://github.com/cmc-hive/flightdeck)
 [![models](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fmodels.json&cacheSeconds=300&v=202612060430)](https://github.com/cmc-hive/flightdeck)
 [![cache](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fcache.json&cacheSeconds=300&v=202612060430)](https://github.com/cmc-hive/flightdeck)
+[![viberank](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fviberank.json&cacheSeconds=300&v=202612060430)](https://viberank.app/profile/cmc-hive)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2b2b2b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/cbxmc/)
 
@@ -141,3 +142,4 @@ flightdeck exists so those failures are detectable rather than silent. It reconc
 I was CEO of VeUP, an AWS partner, from 2024 to 2026. The telemetry here is my own rig, not a company total. The work I care about is at the frontier: delivery executed by agent swarms, measured honestly enough to trust.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cbxmc-2b2b2b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/cbxmc/)
+[![viberank](https://img.shields.io/badge/viberank-cmc--hive-2b2b2b?style=flat-square&logo=speedtest&logoColor=white)](https://viberank.app/profile/cmc-hive)
