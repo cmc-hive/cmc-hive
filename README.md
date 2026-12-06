@@ -2,7 +2,7 @@
 
 # Christian McCaffrey
 
-**CEO, [VeUP](https://veup.com)** · Florida · AWS Partner
+**Agent-swarm infrastructure** · Florida · CEO of VeUP, Nov 2024 to Sep 2026
 
 ![Rust](https://img.shields.io/badge/-Rust-2b2b2b?style=flat-square&logo=rust&logoColor=dea584)
 ![Swift](https://img.shields.io/badge/-Swift-2b2b2b?style=flat-square&logo=swift&logoColor=F05138)
@@ -13,7 +13,7 @@
 ![Claude](https://img.shields.io/badge/-Claude-2b2b2b?style=flat-square&logo=anthropic&logoColor=d4a27f)
 ![AWS](https://img.shields.io/badge/-AWS-2b2b2b?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 
-*Client delivery runs on an agent swarm. The tooling is public and the numbers are audited.*
+*One keyboard, one agent swarm, all mine. I built it as the bar for my teams to meet and beat. The tooling is public and the numbers are audited.*
 
 [![tokens](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-veup%2Fcmc-veup%2Fmain%2Fbadges%2Ftokens.json&cacheSeconds=300&v=202612060300)](https://github.com/cmc-veup/flightdeck)
 [![subagent share](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-veup%2Fcmc-veup%2Fmain%2Fbadges%2Fsubagents.json&cacheSeconds=300&v=202612060300)](https://github.com/cmc-veup/flightdeck)
@@ -23,7 +23,6 @@
 [![viberank](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-veup%2Fcmc-veup%2Fmain%2Fbadges%2Fviberank.json&cacheSeconds=300&v=202612060300)](https://viberank.app/profile/cmc-veup)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2b2b2b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/cbxmc/)
-[![VeUP](https://img.shields.io/badge/veup.com-2b2b2b?style=flat-square&logo=google-chrome&logoColor=white)](https://veup.com)
 
 `Multi-Agent Delivery` · `Agentic Coding` · `Tropical Attention` · `AWS` · `Rust` · `Swift` · `Local-First AI`
 
@@ -52,7 +51,7 @@ Blue is work I direct. Amber is work the swarm directs on its own — about half
 
 ## The Operating Model
 
-I run an AWS partner business where delivery is increasingly executed by agent swarms rather than by hand. That is a claim people make loosely, so here is what it concretely means day to day.
+Every number on this page is one person: me, directing agent swarms on my own rig. As CEO of an AWS partner I built it as the frontier for the company, a measured bar for everyone to meet and exceed. People make this kind of claim loosely, so here is what it concretely means day to day.
 
 <!-- BEGIN LIVE-TABLE -->
 | | |
@@ -140,7 +139,7 @@ flightdeck exists so those failures are detectable rather than silent. It reconc
 
 ## Connect
 
-I run [VeUP](https://veup.com), an AWS partner. The work I care about is at the frontier: delivery executed by agent swarms, measured honestly enough to trust.
+I was CEO of VeUP, an AWS partner, from November 2024 to September 2026. The telemetry here is my own rig, not a company total. The work I care about is at the frontier: delivery executed by agent swarms, measured honestly enough to trust.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cbxmc-2b2b2b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/cbxmc/)
 [![viberank](https://img.shields.io/badge/viberank-cmc--veup-2b2b2b?style=flat-square&logo=speedtest&logoColor=white)](https://viberank.app/profile/cmc-veup)
