@@ -55,7 +55,7 @@ FLIGHTDECK="${FLIGHTDECK_REPO:-$HOME/projects/flightdeck}"
 # `|| true`: a board fetch that fails must not abort the whole refresh under
 # `set -e`. An empty RANK is handled below by keeping the previous badge.
 RANK=$(python3 "$HOME/.claude/skills/flightdeck-operations/scripts/rank-watch.py" \
-         --user "${VIBERANK_USER:-cmc-veup}" 2>/dev/null | python3 -c "
+         --user "${VIBERANK_USER:-cmc-hive}" 2>/dev/null | python3 -c "
 import json,sys
 t=sys.stdin.read()
 try: print(json.loads(t[t.index('{'):]).get('rank') or '')
