@@ -162,6 +162,8 @@ git commit -qm "profile: refresh telemetry $(date -u +%Y-%m-%dT%H:%MZ)"
 # stays correct no matter who is "active".
 _OWNER="${PROFILE_OWNER:-cmc-hive}"
 _TOKEN=$([ -n "$GH" ] && "$GH" auth token -u "$_OWNER" -h github.com 2>/dev/null || true)
+# gh keeps a renamed account's token under its old login (cmc-hive was justakeyboardbetweenus).
+[ -z "$_TOKEN" ] && _TOKEN=$([ -n "$GH" ] && "$GH" auth token -u "${PROFILE_TOKEN_USER:-justakeyboardbetweenus}" -h github.com 2>/dev/null || true)
 if [ -n "$_TOKEN" ]; then
   # Token in the URL rather than a stored remote: nothing is written to
   # .git/config, so the credential never persists on disk.
