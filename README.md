@@ -86,7 +86,7 @@ The interesting problems at this scale are not prompting problems. They are coor
 - **Order-invariant.** The reduction is a max, not a sum, so a result does not depend on the order operands are combined in — bitwise reproducible across hardware rather than approximately so.
 - **Interpretability that is not a heatmap.** The argmax at each node *is* a discrete route, so attributions are exact rather than inferred, and each carries a margin: min-gap/2 on the scores. Input-space radii divide by the block's Lipschitz constant, since Q, K and V each carry a copy of the input.
 
-Built on Jeffrey Emanuel's [model_guided_research](https://github.com/Dicklesworthstone/model_guided_research), which explores eleven exotic mathematical structures as transformer primitives — most as swappable attention blocks, plus an ordinal learning-rate schedule and a hyperreal optimizer. Carried into on-device safety inference and a scoring engine.
+Built on Jeffrey Emanuel's [model_guided_research](https://github.com/Dicklesworthstone/model_guided_research), which explores eleven exotic mathematical structures as transformer primitives — most as swappable attention blocks, plus an ordinal learning-rate schedule and a hyperreal optimizer. Carried into embedded devices.
 
 ---
 
