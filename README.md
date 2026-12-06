@@ -15,11 +15,11 @@
 
 *One keyboard, one agent swarm, all mine. I built it as the bar for my teams to meet and beat. The tooling is public and the numbers are audited.*
 
-[![tokens](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjustakeyboardbetweenus%2Fjustakeyboardbetweenus%2Fmain%2Fbadges%2Ftokens.json&cacheSeconds=300&v=202612060430)](https://github.com/justakeyboardbetweenus/flightdeck)
-[![subagent share](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjustakeyboardbetweenus%2Fjustakeyboardbetweenus%2Fmain%2Fbadges%2Fsubagents.json&cacheSeconds=300&v=202612060430)](https://github.com/justakeyboardbetweenus/flightdeck)
-[![swarm](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjustakeyboardbetweenus%2Fjustakeyboardbetweenus%2Fmain%2Fbadges%2Fswarm.json&cacheSeconds=300&v=202612060430)](https://github.com/justakeyboardbetweenus/flightdeck)
-[![models](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjustakeyboardbetweenus%2Fjustakeyboardbetweenus%2Fmain%2Fbadges%2Fmodels.json&cacheSeconds=300&v=202612060430)](https://github.com/justakeyboardbetweenus/flightdeck)
-[![cache](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjustakeyboardbetweenus%2Fjustakeyboardbetweenus%2Fmain%2Fbadges%2Fcache.json&cacheSeconds=300&v=202612060430)](https://github.com/justakeyboardbetweenus/flightdeck)
+[![tokens](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Ftokens.json&cacheSeconds=300&v=202612060430)](https://github.com/cmc-hive/flightdeck)
+[![subagent share](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fsubagents.json&cacheSeconds=300&v=202612060430)](https://github.com/cmc-hive/flightdeck)
+[![swarm](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fswarm.json&cacheSeconds=300&v=202612060430)](https://github.com/cmc-hive/flightdeck)
+[![models](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fmodels.json&cacheSeconds=300&v=202612060430)](https://github.com/cmc-hive/flightdeck)
+[![cache](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fcache.json&cacheSeconds=300&v=202612060430)](https://github.com/cmc-hive/flightdeck)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2b2b2b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/cbxmc/)
 
@@ -42,7 +42,7 @@ Blue is work I direct. Amber is work the swarm directs on its own — about half
 <!-- BEGIN LIVE-SUMMARY -->
 > [!NOTE]
 > **268.0B tokens** over 211 active days · 39 models · 9 labs · 94% cache reads · 82% spent by subagents.
-> Reconciled by [flightdeck](https://github.com/justakeyboardbetweenus/flightdeck) from transcripts on disk, plus archives of the
+> Reconciled by [flightdeck](https://github.com/cmc-hive/flightdeck) from transcripts on disk, plus archives of the
 > months Claude Code deleted. April is still gone, so this is a floor. Regenerated hourly.
 <!-- END LIVE-SUMMARY -->
 
@@ -70,10 +70,10 @@ The interesting problems at this scale are not prompting problems. They are coor
 
 | Project | Lang | What it does |
 |:--------|:----:|:-------------|
-| [**flightdeck**](https://github.com/justakeyboardbetweenus/flightdeck) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Truthful multi-provider token accounting for local AI coding agents. Reads the transcripts Claude Code, Codex, Grok and anything behind a Claude Code shell already write to disk. Recovers months the tooling deleted, treats subagent spend as a first-class dimension, and prices every token at the rate in force when it was spent. |
-| [**zfc**](https://github.com/justakeyboardbetweenus/zfc-skill) | ![Markdown](https://img.shields.io/badge/-Skill-2b2b2b?style=flat-square&logo=markdown&logoColor=white) | Zero Framework Cognition (Yegge) as an agent skill. Keep judgment in the model and heuristics out of the application. Violation catalog, audit playbook, model routing, identity discipline. Every regex you write against model output is a bet against the next model. |
-| [**ai-sdlc-gate**](https://github.com/justakeyboardbetweenus/ai-sdlc-gate) | ![YAML](https://img.shields.io/badge/-Actions-2b2b2b?style=flat-square&logo=githubactions&logoColor=white) | A two-layer PR gate for repos where most code is written by agents. Deterministic checks block first; a model reviews second, and only findings that survive N-way adversarial verification are reported. Regex gathers secret candidates, a model judges them — because five patterns deciding what a secret is, is a pattern making a judgement call. |
-| [**claude-cli-oauth-brain-transport**](https://github.com/justakeyboardbetweenus/claude-cli-oauth-brain-transport-skill) | ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) | Using the Claude CLI as a first-class inference path for swarm orchestration. What the print-mode envelope actually guarantees, why `--json-schema` does not constrain it, and how to get reliably parseable output anyway. |
+| [**flightdeck**](https://github.com/cmc-hive/flightdeck) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Truthful multi-provider token accounting for local AI coding agents. Reads the transcripts Claude Code, Codex, Grok and anything behind a Claude Code shell already write to disk. Recovers months the tooling deleted, treats subagent spend as a first-class dimension, and prices every token at the rate in force when it was spent. |
+| [**zfc**](https://github.com/cmc-hive/zfc-skill) | ![Markdown](https://img.shields.io/badge/-Skill-2b2b2b?style=flat-square&logo=markdown&logoColor=white) | Zero Framework Cognition (Yegge) as an agent skill. Keep judgment in the model and heuristics out of the application. Violation catalog, audit playbook, model routing, identity discipline. Every regex you write against model output is a bet against the next model. |
+| [**ai-sdlc-gate**](https://github.com/cmc-hive/ai-sdlc-gate) | ![YAML](https://img.shields.io/badge/-Actions-2b2b2b?style=flat-square&logo=githubactions&logoColor=white) | A two-layer PR gate for repos where most code is written by agents. Deterministic checks block first; a model reviews second, and only findings that survive N-way adversarial verification are reported. Regex gathers secret candidates, a model judges them — because five patterns deciding what a secret is, is a pattern making a judgement call. |
+| [**claude-cli-oauth-brain-transport**](https://github.com/cmc-hive/claude-cli-oauth-brain-transport-skill) | ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) | Using the Claude CLI as a first-class inference path for swarm orchestration. What the print-mode envelope actually guarantees, why `--json-schema` does not constrain it, and how to get reliably parseable output anyway. |
 
 ---
 
