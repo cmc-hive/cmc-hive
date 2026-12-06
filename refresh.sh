@@ -92,7 +92,7 @@ body = (
     f"> **{m['tokens']/1e9:.1f}B tokens** over {m['days_active']} active days · "
     f"{m['models']} models · {m['vendors']} labs · {m['cache_read_pct']:.0f}% cache reads · "
     f"{m['subagent_pct']:.0f}% spent by subagents.\n"
-    "> Reconciled by [flightdeck](https://github.com/cmc-veup/flightdeck) from transcripts on "
+    "> Reconciled by [flightdeck](https://github.com/justakeyboardbetweenus/flightdeck) from transcripts on "
     "disk, plus archives of the\n> months Claude Code deleted. April is still gone, so this is "
     "a floor. Regenerated hourly."
 )
@@ -160,7 +160,7 @@ git commit -qm "profile: refresh telemetry $(date -u +%Y-%m-%dT%H:%MZ)"
 # A scheduled job must not depend on ambient interactive state. Resolve a token
 # for the OWNING account out of gh's own store and push with that, so the job
 # stays correct no matter who is "active".
-_OWNER="${PROFILE_OWNER:-cmc-veup}"
+_OWNER="${PROFILE_OWNER:-justakeyboardbetweenus}"
 _TOKEN=$([ -n "$GH" ] && "$GH" auth token -u "$_OWNER" -h github.com 2>/dev/null || true)
 if [ -n "$_TOKEN" ]; then
   # Token in the URL rather than a stored remote: nothing is written to
