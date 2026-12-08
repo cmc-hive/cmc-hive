@@ -15,12 +15,12 @@
 
 *One keyboard, one agent swarm, all mine. I built it as the bar for my teams to meet and beat. The tooling is public and the numbers are audited.*
 
-[![tokens](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Ftokens.json&cacheSeconds=300&v=202612080123)](https://github.com/cmc-hive/flightdeck)
-[![subagent share](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fsubagents.json&cacheSeconds=300&v=202612080123)](https://github.com/cmc-hive/flightdeck)
-[![swarm](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fswarm.json&cacheSeconds=300&v=202612080123)](https://github.com/cmc-hive/flightdeck)
-[![models](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fmodels.json&cacheSeconds=300&v=202612080123)](https://github.com/cmc-hive/flightdeck)
-[![cache](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fcache.json&cacheSeconds=300&v=202612080123)](https://github.com/cmc-hive/flightdeck)
-[![viberank](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fviberank.json&cacheSeconds=300&v=202612080123)](https://viberank.app/profile/cmc-hive)
+[![tokens](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Ftokens.json&cacheSeconds=300&v=202612080141)](https://github.com/cmc-hive/flightdeck)
+[![subagent share](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fsubagents.json&cacheSeconds=300&v=202612080141)](https://github.com/cmc-hive/flightdeck)
+[![swarm](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fswarm.json&cacheSeconds=300&v=202612080141)](https://github.com/cmc-hive/flightdeck)
+[![models](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fmodels.json&cacheSeconds=300&v=202612080141)](https://github.com/cmc-hive/flightdeck)
+[![cache](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fcache.json&cacheSeconds=300&v=202612080141)](https://github.com/cmc-hive/flightdeck)
+[![viberank](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fviberank.json&cacheSeconds=300&v=202612080141)](https://viberank.app/profile/cmc-hive)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2b2b2b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/cbxmc/)
 
@@ -42,7 +42,7 @@ Blue is work I direct. Amber is work the swarm directs on its own — about half
 
 <!-- BEGIN LIVE-SUMMARY -->
 > [!NOTE]
-> **270.1B tokens** over 212 active days · 39 models · 9 labs · 94% cache reads · 82% spent by subagents.
+> **270.1B tokens** over 213 active days · 39 models · 9 labs · 94% cache reads · 84% spent by subagents.
 > Reconciled by [flightdeck](https://github.com/cmc-hive/flightdeck) from transcripts on disk, plus archives of the
 > months Claude Code deleted. April is still gone, so this is a floor. Regenerated hourly.
 <!-- END LIVE-SUMMARY -->
@@ -56,8 +56,8 @@ Every number on this page is one person: me, directing agent swarms on my own ri
 <!-- BEGIN LIVE-TABLE -->
 | | |
 |---|---|
-| **Scale** | 0 → 906 agents/day, elastic · typical wave 0–0 · 28 in flight at peak hour |
-| **Fan-out** | 82% of recent tokens spent by subagents; 58% across the months whose transcripts survived. |
+| **Scale** | 0 → 906 agents/day, elastic · typical wave 0–0 · 23 in flight at peak hour |
+| **Fan-out** | 84% of recent tokens spent by subagents; 58% across the months whose transcripts survived. |
 | **Provider diversity** | 39 models, 9 labs — though one carries 94% of spend. |
 | **Cost discipline** | 94% of tokens are cache reads, at a tenth of input price. |
 | **Accounting** | 100% priced from a published card, 0.3% estimated, 0.1% unpriced — at the rate in force *when spent*. |
