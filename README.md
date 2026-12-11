@@ -15,12 +15,12 @@
 
 *One keyboard, one agent swarm, all mine. I built it as the bar for my teams to meet and beat. The tooling is public and the numbers are audited.*
 
-[![tokens](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Ftokens.json&cacheSeconds=300&v=202612110354)](https://github.com/cmc-hive/flightdeck)
-[![subagent share](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fsubagents.json&cacheSeconds=300&v=202612110354)](https://github.com/cmc-hive/flightdeck)
-[![swarm](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fswarm.json&cacheSeconds=300&v=202612110354)](https://github.com/cmc-hive/flightdeck)
-[![models](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fmodels.json&cacheSeconds=300&v=202612110354)](https://github.com/cmc-hive/flightdeck)
-[![cache](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fcache.json&cacheSeconds=300&v=202612110354)](https://github.com/cmc-hive/flightdeck)
-[![viberank](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fviberank.json&cacheSeconds=300&v=202612110354)](https://viberank.app/profile/cmc-hive)
+[![tokens](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Ftokens.json&cacheSeconds=300&v=202612110410)](https://github.com/cmc-hive/flightdeck)
+[![subagent share](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fsubagents.json&cacheSeconds=300&v=202612110410)](https://github.com/cmc-hive/flightdeck)
+[![swarm](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fswarm.json&cacheSeconds=300&v=202612110410)](https://github.com/cmc-hive/flightdeck)
+[![models](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fmodels.json&cacheSeconds=300&v=202612110410)](https://github.com/cmc-hive/flightdeck)
+[![cache](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fcache.json&cacheSeconds=300&v=202612110410)](https://github.com/cmc-hive/flightdeck)
+[![viberank](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcmc-hive%2Fcmc-hive%2Fmain%2Fbadges%2Fviberank.json&cacheSeconds=300&v=202612110410)](https://viberank.app/profile/cmc-hive)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2b2b2b?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/cbxmc/)
 
