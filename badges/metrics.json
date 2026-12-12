@@ -1,12 +1,12 @@
 {
-  "tokens": 289518248905,
+  "tokens": 289527170129,
   "days_active": 217,
   "days_covered": 217,
   "span_start": "2026-02-10",
   "span_end": "2026-12-12",
-  "subagent_pct": 85.75275025754074,
-  "subagent_pct_alltime": 63.1851549978087,
-  "subagent_pct_intact": 60.25079121980697,
+  "subagent_pct": 85.75311316092393,
+  "subagent_pct_alltime": 63.186074389256405,
+  "subagent_pct_intact": 60.25170841254464,
   "delegating_providers": [
     "claude",
     "deepseek",
@@ -14,11 +14,11 @@
   ],
   "intact_months": 9,
   "damaged_months": 2,
-  "cache_read_pct": 94.05639831697061,
-  "cache_pct": 98.05175217931294,
-  "unpriced_pct": 0.19800529153364743,
-  "estimated_pct": 0.32156146774308386,
-  "top_vendor_pct": 93.93800650223812,
+  "cache_read_pct": 94.05654249308756,
+  "cache_pct": 98.05178897512599,
+  "unpriced_pct": 0.1979985514541951,
+  "estimated_pct": 0.3215505218242924,
+  "top_vendor_pct": 93.93821285186392,
   "models": 40,
   "vendors": 9,
   "peak_sessions": 30,
@@ -34,6 +34,6 @@
   "wave_ceiling": 906,
   "wave_max": 0,
   "window_days": 30,
-  "rank": 20,
-  "tier": "Supernova"
+  "rank": null,
+  "tier": null
 }
