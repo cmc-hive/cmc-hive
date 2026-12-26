@@ -1,5 +1,5 @@
 {
-  "tokens": 307680255573,
+  "tokens": 307698232829,
   "days_active": 230,
   "days_covered": 230,
   "span_start": "2026-02-10",
@@ -14,11 +14,11 @@
   ],
   "intact_months": 9,
   "damaged_months": 2,
-  "cache_read_pct": 94.26108509433332,
-  "cache_pct": 98.10370365447473,
-  "unpriced_pct": 7.590958101516595e-05,
-  "estimated_pct": 0.4332236984175268,
-  "top_vendor_pct": 91.75178023968546,
+  "cache_read_pct": 94.26136538984737,
+  "cache_pct": 98.10373746025249,
+  "unpriced_pct": 7.590471169693596e-05,
+  "estimated_pct": 0.4331959087232069,
+  "top_vendor_pct": 91.74589470310127,
   "models": 49,
   "vendors": 9,
   "peak_sessions": 26,
@@ -34,6 +34,6 @@
   "wave_ceiling": 906,
   "wave_max": 0,
   "window_days": 30,
-  "rank": 23,
+  "rank": 24,
   "tier": "Supernova"
 }
