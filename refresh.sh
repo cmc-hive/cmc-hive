@@ -8,6 +8,11 @@
 # Runs hourly via com.cmc.profile.refresh. Safe to run by hand.
 set -euo pipefail
 
+# launchd's PATH resolves `python3` to Xcode's 3.9, which runs `badges` about
+# 4x slower than Homebrew's: under load it overran a 900s cap and the profile
+# froze at 2026-12-29 21:17Z. Prefer Homebrew's python3 for every call.
+[ -x /opt/homebrew/bin/python3 ] && export PATH="/opt/homebrew/bin:$PATH"
+
 # `timeout` is NOT in macOS base (Homebrew coreutils) and launchd's PATH does
 # not include /opt/homebrew/bin — calling it bare exits 127. Resolve it, and
 # degrade to running unguarded rather than not running at all.
@@ -63,18 +68,18 @@ except Exception: print('')" 2>/dev/null || true)
 
 # Tier is NOT in the board payload — it is a viberank UI band, so it cannot be
 # fetched and stays configurable. Rank is the part that actually moves.
-TIER="${VIBERANK_TIER:-Supernova}"
+TIER="${VIBERANK_TIER:-Hypernova}"
 
 cd "$FLIGHTDECK"
 run_capped 600 python3 -m flightdeck.cli collect --quiet || echo "profile: collect timed out or skipped — badges will use the current DB" >&2
 # No rank fetched: regenerate every other badge and leave viberank.json as it
 # was. Publishing a guessed position is worse than publishing yesterday's.
 if [ -n "$RANK" ]; then
-  run_capped 300 python3 -m flightdeck.cli badges --out "$PROFILE" --rank "$RANK" --tier "$TIER" --days 30 >/dev/null
+  run_capped 900 python3 -m flightdeck.cli badges --out "$PROFILE" --rank "$RANK" --tier "$TIER" --days 30 >/dev/null
 else
   echo "profile: rank fetch failed — keeping the previous viberank badge" >&2
   cp -f "$PROFILE/badges/viberank.json" /tmp/viberank.keep 2>/dev/null || true
-  run_capped 300 python3 -m flightdeck.cli badges --out "$PROFILE" --days 30 >/dev/null
+  run_capped 900 python3 -m flightdeck.cli badges --out "$PROFILE" --days 30 >/dev/null
   cp -f /tmp/viberank.keep "$PROFILE/badges/viberank.json" 2>/dev/null || true
 fi
 
